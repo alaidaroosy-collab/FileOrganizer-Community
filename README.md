@@ -14,7 +14,7 @@ This is the first public source edition of a studio tool. No broad adoption, ind
 - Optional local face search using OpenCV YuNet and SFace. Private indexes and models are not distributed here.
 
 ## Build and test
-Requires macOS 13+ and Swift 5.9+ (Xcode or Command Line Tools). Core Swift targets have no external package dependencies.
+Requires macOS 13+ and Swift 5.9+ (Xcode or Command Line Tools). Core Swift targets have no external package dependencies. A complete compatible Xcode toolchain is recommended for the GUI and XCTest; Command Line Tools alone may lack required components. See [current validation and limitations](VALIDATION.md).
 
 ```sh
 git clone https://github.com/alaidaroosy-collab/FileOrganizer-Community.git
