@@ -1,0 +1,24 @@
+.build/
+dist/
+.swiftpm/
+.DS_Store
+._*
+*.xcuserstate
+xcuserdata/
+*.swp
+# personal signature image used by the welcome window (kept out of the repo on purpose)
+scripts/Resources/signature.png
+.fileorganizer/
+
+# face search: models are fetched by scripts/fetch_models.sh; the index and results hold biometric data and never go to git
+models/*.onnx
+face-search-results/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+__pycache__/
+
+# build outputs and run logs live in the project folder but never in git
+release/
+logs/
+face-index/
